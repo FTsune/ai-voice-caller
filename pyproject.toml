@@ -1,0 +1,43 @@
+[project]
+name = "ai-voice-caller"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "audioop-lts>=0.2.2",
+    "celery>=5.6.2",
+    "fastapi>=0.129.0",
+    "numpy>=2.4.2",
+    "openai>=2.21.0",
+    "pydantic-ai>=1.62.0",
+    "pydantic-settings>=2.13.1",
+    "sounddevice>=0.5.5",
+    "soundfile>=0.13.1",
+    "twilio>=9.10.2",
+    "uvicorn>=0.41.0",
+]
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.38.1",
+    "pre-commit>=4.5.1",
+    "ruff>=0.15.2",
+]
+
+[tool.ruff]
+extend-exclude = ["tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = [
+  "E402",  # module level import not at top of file
+]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.basedpyright]
+include = ["app", "tests"]
+exclude = ["tests/audio"]
+typeCheckingMode = "standard"
