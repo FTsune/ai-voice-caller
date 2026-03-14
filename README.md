@@ -13,6 +13,7 @@ AI-powered voice and SMS communication platform built with FastAPI. Handles real
 
 ### Required Tools
 
+- **Python 3.12+** — [Download](https://www.python.org/downloads/)
 - **uv** — Python package manager. Install from [here](https://docs.astral.sh/uv/getting-started/installation/)
 
 ### IDE Extensions
@@ -31,7 +32,7 @@ To use this project’s linting and formatting setup:
 1. Clone the repository and enter the project directory:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/FTsune/ai-voice-caller.git
 cd ai-voice-caller
 ```
 
