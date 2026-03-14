@@ -13,7 +13,7 @@ AI-powered voice and SMS communication platform built with FastAPI. Handles real
 
 ### Required Tools
 
-- **Python 3.12+** — [Download](https://www.python.org/downloads/)
+- **Python 3.12+** — Required runtime for this project. Install from [here](https://www.python.org/downloads/)
 - **uv** — Python package manager. Install from [here](https://docs.astral.sh/uv/getting-started/installation/)
 
 ### IDE Extensions
